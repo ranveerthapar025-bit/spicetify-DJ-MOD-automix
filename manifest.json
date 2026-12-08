@@ -1,6 +1,6 @@
 {
   "name": "DJ Mix",
-  "description": "Real DJ transitions in Spotify. Beat-matched, tempo-synced overlaps on Premium from Spotify's hidden automix engine, and a smooth fade at the same mix points on Spotify Free. Seek-bar mix marker, Mix now / Skip, filters and history.",
+  "description": "Real DJ transitions in Spotify, now with its own app page (live decks, setlist forecast, Mix Lab). Beat-matched, tempo-synced overlaps on Premium from Spotify's hidden automix engine, and a smooth fade at the same mix points on Spotify Free.",
   "preview": "assets/preview.png",
   "main": "djmix.js",
   "readme": "README.md",
