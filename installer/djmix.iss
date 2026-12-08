@@ -18,7 +18,7 @@
 #endif
 #define AppName      "DJ Mix for Spotify"
 #define AppPublisher "DJ Mix contributors"
-#define AppURL       "https://github.com/VanshCoder01/spicetify-DJ-MOD-automix"
+#define AppURL       "https://github.com/ranveerthapar025-bit/spicetify-DJ-MOD-automix"
 
 [Setup]
 AppId={{5E0B7C61-3A9D-4F2E-B8C4-7D1A9E6F2C35}

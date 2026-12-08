@@ -92,7 +92,7 @@ New in v0.6.0: DJ Mix gets its own page in Spotify's sidebar.
 
 ### Easiest — Windows installer (recommended)
 
-1. Download **`DJMix-Setup-<version>.exe`** from the [latest release](https://github.com/VanshCoder01/spicetify-DJ-MOD-automix/releases/latest).
+1. Download **`DJMix-Setup-<version>.exe`** from the [latest release](https://github.com/ranveerthapar025-bit/spicetify-DJ-MOD-automix/releases/latest).
 2. Run it and click through the wizard. It checks for Spotify, offers to install Spicetify if you don't have it, installs the DJ Mix app, swaps out any older DJ Mix, and restarts Spotify.
 3. Click **DJ Mix** in Spotify's sidebar.
 
